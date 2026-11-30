@@ -6,7 +6,12 @@ Interested in software engineering, distributed systems, developer tooling and o
 
 I enjoy building useful software, exploring new technologies and making complicated things simpler.
 
-<a href="https://www.ukm.my/"><img src="https://www.ukm.my/pkk/wp-content/uploads/download/ukmlogo/en/UKMOfficialLogo.png" width="110" alt="Universiti Kebangsaan Malaysia logo"></a>
+<a href="https://www.ukm.my/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://www.ukm.my/pkk/wp-content/uploads/download/ukmlogo/en/UKMOfficialLogo_whitetext.png">
+    <img src="https://www.ukm.my/pkk/wp-content/uploads/download/ukmlogo/en/UKMOfficialLogo.png" width="165" alt="Universiti Kebangsaan Malaysia logo">
+  </picture>
+</a>
 
 **Universiti Kebangsaan Malaysia (UKM)**<br>
 Bachelor of Software Engineering with Honours (Information System Development)
